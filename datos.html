@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="investigacion">
+        <h1>DOM vs BOM</h1>
+        <h3>Una elaboracion de un cuadro comparativo de DOM vs BOM</h3>
+        <button id="btnMostrarLista" onclick="mostrarListas()">Mostrar Lista de ciudades</button>
+        <button id="btnEsconderLista" onclick="esconderListas()">Esconder Lista de ciudades</button>
+    </div>
+    <ul id="listaCiudades">
+
+    </ul>
+    
+    <section class="cuadroComparativo">
+        <table>
+            <tr>
+                <th>Características</th>
+                <th>DOM</th>
+                <th>BOM</th>
+            </tr>
+    
+            <tr>
+                <th>Definición</th>
+                <td>
+                    Es una interfaz de programación que representa el documento HTML o XML como un árbol de nodos,
+                    permitiendo a los lenguajes de programación (principalmente JavaScript) acceder y modificar
+                    dinámicamente su contenido.
+                </td>
+                <td>
+                    Es un conjunto de objetos que representan el entorno del navegador, permitiendo a JavaScript
+                    interactuar con sus funcionalidades externas al documento.
+                </td>
+            </tr>
+    
+            <tr>
+                <th>Objeto principal</th>
+                <td><code>document</code></td>
+                <td><code>window</code></td>
+            </tr>
+    
+            <tr>
+                <th>Qué representa</th>
+                <td>La estructura interna del documento web</td>
+                <td>El entorno y comportamiento del navegador</td>
+            </tr>
+    
+            <tr>
+                <th>Acceso a HTML</th>
+                <td>Sí, puede acceder y modificar etiquetas HTML</td>
+                <td>No tiene acceso directo al HTML</td>
+            </tr>
+    
+            <tr>
+                <th>Manipulación de contenido</th>
+                <td>Puede crear, eliminar y modificar elementos</td>
+                <td>No modifica contenido del documento</td>
+            </tr>
+    
+            <tr>
+                <th>Manipulación de estilos</th>
+                <td>Puede modificar estilos CSS</td>
+                <td>No controla estilos CSS</td>
+            </tr>
+    
+            <tr>
+                <th>Manejo de eventos</th>
+                <td>Eventos sobre elementos (click, submit, keypress)</td>
+                <td>Eventos del navegador (load, resize, scroll)</td>
+            </tr>
+    
+            <tr>
+                <th>Ejemplos de objetos</th>
+                <td>
+                    document, element, node
+                </td>
+                <td>
+                    window, location, history, navigator, screen
+                </td>
+            </tr>
+    
+            <tr>
+                <th>Casos de uso</th>
+                <td>
+                    Validación de formularios, contenido dinámico, animaciones
+                </td>
+                <td>
+                    Redirecciones, alertas, control del historial y tamaño de pantalla
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
